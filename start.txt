@@ -1,0 +1,10 @@
+python -m venv venv
+# Windows: venv\Scripts\activate
+source venv/bin/activate
+pip install -r requirements.txt
+python init_db.py
+python seed_books.py
+python run.py
+Как создать администратора?
+Самый простой учебный способ – после регистрации в базе поставить is_admin = 1 у нужного пользователя (SQLite).
+Либо запустить отдельный скрипт, который создаст такого пользователя.
